@@ -1,2 +1,1 @@
-Welcome to the projetOracle wiki!
-Bonjour en français
+Bonjour, et bienvenue sur le wiki du magnifique projetOracle! 
